@@ -17,7 +17,7 @@ flowchart LR
 |---|---|---|
 | `Justfile` | Top-level operational interface (`status`, `tune`, `start-shizuku`, `termux-provision`). | `Justfile` |
 | `devices/` | Declarative per-device definitions, app lists, and tuning targets. | `devices/` |
-| `scripts/` | Shell/ADB helpers applying settings, Shizuku startup, and Termux provisioning. | `scripts/` |
+| `scripts/`, `tests/` | Shell/Python ADB & Termux helpers (`scripts/`) and unit tests (`tests/test_scripts.py`). | `scripts/`, `tests/test_scripts.py` |
 | `docs/` | Operational notes and device guides. | `docs/` |
 
 ## Invariants
